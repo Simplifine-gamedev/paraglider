@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "paraglider",
+  "version": "1.0.0",
+  "name": "Paraglider",
+  "description": "Adds a Paraglider item inspired by Zelda BOTW for gliding through the air",
+  "authors": ["ali77sina"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.orca.paraglider.ParagliderMod"],
+    "client": ["com.orca.paraglider.ParagliderClientMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
